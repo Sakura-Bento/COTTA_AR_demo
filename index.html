@@ -29,14 +29,19 @@
 
   <h2>マフィン型のサイズを確認</h2>
 
- <model-viewer
-    src="https://modelviewer.dev/shared-assets/models/Astronaut.glb"
+  <p>3Dモデルを回転させて確認できます。</p>
+  <p>ARボタンから実際の空間に配置できます。</p>
+
+  <model-viewer
+    src="./muffin_00.glb"
+    ios-src="./muffin.usdz"
     alt="6個取りマフィン型"
     camera-controls
+    auto-rotate
     ar
-    ar-modes="scene-viewer"
->
-</model-viewer>
+    ar-modes="webxr scene-viewer quick-look"
+    ar-scale="fixed">
+  </model-viewer>
 
 </body>
 </html>
